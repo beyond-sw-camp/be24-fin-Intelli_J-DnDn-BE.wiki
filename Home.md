@@ -4,6 +4,9 @@ DnDn 백엔드의 구조, 인증/인가, 데이터 처리, 비동기 이벤트, 
 
 ---
 
+| WBS | 개발 일정, 담당 업무, 진행 계획 정리 | [WBS 바로 가기](https://docs.google.com/spreadsheets/d/1zKD-VeyADUBgm0aWjMegf7iwteayjSAPxC_qzSimDQM/edit?usp=sharing) |
+| 요구사항 명세서 | 기능 요구사항 및 비기능 요구사항 정리 | [요구사항 명세서 바로 가기](https://docs.google.com/spreadsheets/d/1fuJQMvBLo1qCz4FHHyBuD-mh7SdobIo3/edit?usp=sharing&ouid=106232743371302790593&rtpof=true&sd=true) |
+
 ## 기술 문서
 
 | 페이지 | 내용 |
@@ -22,5 +25,8 @@ DnDn 백엔드의 구조, 인증/인가, 데이터 처리, 비동기 이벤트, 
 | --- | --- |
 | [[API 영상]] | API 테스트 영상 |
 | [[ERD 문서]] | 데이터베이스 ERD |
+| [WBS 바로 가기](https://docs.google.com/spreadsheets/d/1zKD-VeyADUBgm0aWjMegf7iwteayjSAPxC_qzSimDQM/edit?usp=sharing) | WBS 문서 |
+| [요구사항 명세서 바로 가기](https://docs.google.com/spreadsheets/d/1fuJQMvBLo1qCz4FHHyBuD-mh7SdobIo3/edit?usp=sharing&ouid=106232743371302790593&rtpof=true&sd=true) | 요구사항 명세서 |
+
 
 ---
