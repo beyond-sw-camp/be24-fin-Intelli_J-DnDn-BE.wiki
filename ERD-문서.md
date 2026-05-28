@@ -1,5 +1,4 @@
 ## 모놀리식 ERD
-<img width="1271" height="997" alt="image" src="https://github.com/user-attachments/assets/c80f2264-e96f-4ed6-ab23-fe3b7f154183" /><br/>
 <img width="1321" height="1008" alt="image" src="https://github.com/user-attachments/assets/af38ab4e-03fb-4f3e-a3d0-896001a8a11d" /><br/>
 ERD 확인 [dndn-core-erd.pdf](https://github.com/user-attachments/files/28334016/dndn-core-erd.pdf)><br/><br/>
 
