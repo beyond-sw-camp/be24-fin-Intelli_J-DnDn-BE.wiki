@@ -1,5 +1,5 @@
 ## 모놀리식 ERD
-<img width="5151" height="4500" alt="dndn-core-erd-이미지-1" src="https://github.com/user-attachments/assets/02c4ae72-ff82-4073-83a9-0562743d665a" /><br/><br/>
+<img width="830" height="677" alt="dndn-core-erd-이미지-1" src="https://github.com/user-attachments/assets/02c4ae72-ff82-4073-83a9-0562743d665a" /><br/><br/>
 
 ## 문서 관리 MSA ERD
 <img width="677" height="830" alt="image" src="https://github.com/user-attachments/assets/700b2ff6-5d38-4c7a-96be-11ae6d73f962" /><br/><br/>
